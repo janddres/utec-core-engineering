@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
+"""Module that defines the BaseGeometry class."""
+
 
 class BaseGeometry:
+    """Base class for geometry."""
+
     def area(self):
         raise Exception("area() is not implemented")
 
@@ -10,4 +14,3 @@ class BaseGeometry:
 
         if value <= 0:
             raise ValueError("{} must be greater than 0".format(name))
-
